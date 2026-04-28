@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mechanical Portfolio Preview</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        color: #eef6ff;
+        background:
+          linear-gradient(rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(59, 130, 246, 0.08) 1px, transparent 1px),
+          #080808;
+        background-size: 38px 38px;
+        font-family: Inter, system-ui, sans-serif;
+      }
+      main {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        position: relative;
+        overflow: hidden;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(4rem, 14vw, 12rem);
+        line-height: 0.85;
+        text-transform: uppercase;
+      }
+      p,
+      button,
+      aside {
+        font-family: "JetBrains Mono", monospace;
+      }
+      button {
+        border: 1px solid #f97316;
+        background: rgba(249, 115, 22, 0.15);
+        color: white;
+        padding: 12px 16px;
+      }
+      .assembly {
+        position: absolute;
+        width: min(58vw, 640px);
+        aspect-ratio: 1.6;
+        border: 1px solid rgba(59, 130, 246, 0.35);
+        transform-style: preserve-3d;
+        animation: rotate 9s linear infinite;
+      }
+      .part {
+        position: absolute;
+        border: 1px solid #8fc0ff;
+        background: rgba(59, 130, 246, 0.18);
+        box-shadow: 0 0 28px rgba(59, 130, 246, 0.22);
+        transition: transform 180ms cubic-bezier(0.77, 0, 0.175, 1);
+      }
+      .p1 {
+        inset: 42% 18%;
+      }
+      .p2 {
+        left: 10%;
+        top: 26%;
+        width: 13%;
+        height: 48%;
+      }
+      .p3 {
+        right: 10%;
+        top: 26%;
+        width: 13%;
+        height: 48%;
+      }
+      .exploded .p2 {
+        transform: translateX(-56px);
+      }
+      .exploded .p3 {
+        transform: translateX(56px);
+      }
+      .scanline {
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #f97316, transparent);
+        animation: scan 5s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+      }
+      aside {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        border: 1px solid #f97316;
+        background: rgba(5, 8, 12, 0.9);
+        padding: 14px;
+        width: min(420px, calc(100vw - 36px));
+      }
+      @keyframes scan {
+        from {
+          top: 10%;
+        }
+        to {
+          top: 88%;
+        }
+      }
+      @keyframes rotate {
+        from {
+          transform: perspective(900px) rotateX(58deg) rotateZ(0deg);
+        }
+        to {
+          transform: perspective(900px) rotateX(58deg) rotateZ(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="scanline"></div>
+      <section class="assembly" id="assembly">
+        <div class="part p1"></div>
+        <div class="part p2"></div>
+        <div class="part p3"></div>
+      </section>
+      <div>
+        <p>MISSION CONTROL // MECHANICAL PORTFOLIO</p>
+        <h1>Louis Zhang</h1>
+        <button id="toggle">Toggle exploded view</button>
+      </div>
+      <aside id="log">001 INITIALIZING_SYSTEM_ASSETS... SUCCESS</aside>
+    </main>
+    <script>
+      const assembly = document.querySelector('#assembly');
+      const log = document.querySelector('#log');
+      document.querySelector('#toggle').addEventListener('click', () => {
+        assembly.classList.toggle('exploded');
+        log.textContent = '002 HMI_INPUT_CONFIRMED // 50MS_FLICKER';
+      });
+      window.addEventListener('scroll', () => {
+        log.textContent = '003 SCANNING_STRUCTURAL_MODULES...';
+      });
+    </script>
+  </body>
+</html>

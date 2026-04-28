@@ -1,0 +1,19 @@
+Build this portfolio as a high-end mechanical engineering mission-control interface.
+
+Use:
+- Deep charcoal background #080808.
+- Blueprint Blue #3b82f6 for structure/data.
+- Hazard Orange #f97316 for active states, alerts, and interaction feedback.
+- Inter for headings and JetBrains Mono for HUD/data labels.
+- Mechanical snap transitions; avoid bouncy or squishy motion.
+- Three.js / React Three Fiber for interactive CAD-like 3D elements.
+
+Prioritize the 6-second recruiter scan:
+- Louis Zhang.
+- Polytechnique Montreal.
+- Tesla Manufacturing Engineering Intern, June 2026.
+- Lockheed Martin Mechanical Engineering Intern.
+- CATIA, SolidWorks, Fusion 360.
+- CSA Lunar Transport, Autonomous Reforestation Robot, Oronos Polytechnique.
+
+Interactions should update the Live Log with specific engineering metadata.
