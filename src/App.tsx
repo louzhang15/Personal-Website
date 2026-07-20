@@ -61,7 +61,7 @@ export default function App() {
   const scanSummary = useMemo(() => {
     return [
       `Polytechnique Montreal // expected ${experienceTimeline[2].expected}`,
-      'Tesla manufacturing intern // June 2026',
+      'Currently interning at Tesla // LFP Cell Mfg // Megapacks',
       'Lockheed Martin // structural standards',
       techStackMatrix.Design.join(' // '),
     ];

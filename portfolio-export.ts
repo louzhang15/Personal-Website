@@ -117,7 +117,7 @@ export const masterPrompt: MasterPrompt = {
     },
     interactionPhysics: 'Mechanical Snap transitions with calculated, latched motion. No bouncy or squishy animation.',
     uxPriority:
-      'Surface Polytechnique Montreal, Tesla, Lockheed Martin, CATIA, SolidWorks, Fusion 360, and major mechanical systems within the first 6 seconds.',
+      'Surface Polytechnique Montreal, Tesla (current — LFP Cell Manufacturing, Megapacks), Lockheed Martin, CATIA, SolidWorks, Fusion 360, and major mechanical systems within the first 6 seconds.',
   },
 };
 
@@ -127,13 +127,12 @@ export const experienceTimeline: readonly ExperienceTimelineEntry[] = [
     company: 'Tesla',
     role: 'Manufacturing Engineering Intern',
     startDate: '2026-06',
-    endDate: '2026-08',
     location: 'Nevada',
-    focus: 'High-scale production logic and assembly line optimization.',
-    status: 'ACTIVE_PREPARATION',
+    focus: 'LFP Cell Manufacturing for Megapacks — production line optimization and cell manufacturing processes.',
+    status: 'ACTIVE',
     skills: ['Manufacturing systems', 'Automation', 'Production optimization', 'Python', 'Lean logic'],
     hoverLiveLogMeta: {
-      message: 'ACCESS_GRANTED: NEVADA_GIGAFACTORY_LOGISTICS // ACTIVE_PREPARATION',
+      message: 'ACCESS_GRANTED: NEVADA_LFP_FACTORY_LFP_CELL_MFG // ACTIVE',
       severity: 'access',
       coordinates: '[39.5296 N, 119.8138 W]',
     },
@@ -309,17 +308,17 @@ export const portfolioData = {
           "type": "internship",
           "category": "Internships",
           "title": "Tesla",
-          "subtitle": "Manufacturing Engineering Intern · Cell Engineering",
+          "subtitle": "Manufacturing Engineering Intern · LFP Cell Manufacturing",
           "status": "active",
           "order": 3,
           "skills": [
             "Manufacturing",
             "Automation",
-            "Battery Cell Engineering",
+            "LFP Cell Manufacturing",
             "Python",
             "Lean Six Sigma"
           ],
-          "summary": "Incoming Manufacturing Engineering Intern at Tesla's Gigafactory, Cell Engineering department (Summer 2026). Focused on battery cell manufacturing processes, production line optimization, and automation systems for next-gen energy storage.",
+          "summary": "Manufacturing Engineering Intern at Tesla (Jun 2026 – Present), on the LFP Cell Manufacturing team for Megapacks. Working on cell manufacturing processes, production line optimization, and automation systems for utility-scale energy storage.",
           "links": {
             "github": null,
             "demo": null
@@ -645,17 +644,17 @@ export const portfolioData = {
       "type": "internship",
       "category": "Internships",
       "title": "Tesla",
-      "subtitle": "Manufacturing Engineering Intern · Cell Engineering",
+      "subtitle": "Manufacturing Engineering Intern · LFP Cell Manufacturing",
       "status": "active",
       "order": 3,
       "skills": [
         "Manufacturing",
         "Automation",
-        "Battery Cell Engineering",
+        "LFP Cell Manufacturing",
         "Python",
         "Lean Six Sigma"
       ],
-      "summary": "Incoming Manufacturing Engineering Intern at Tesla's Gigafactory, Cell Engineering department (Summer 2026). Focused on battery cell manufacturing processes, production line optimization, and automation systems for next-gen energy storage.",
+      "summary": "Manufacturing Engineering Intern at Tesla (Jun 2026 – Present), on the LFP Cell Manufacturing team for Megapacks. Working on cell manufacturing processes, production line optimization, and automation systems for utility-scale energy storage.",
       "links": {
         "github": null,
         "demo": null
@@ -966,17 +965,17 @@ export const portfolioData = {
       "type": "internship",
       "category": "Internships",
       "title": "Tesla",
-      "subtitle": "Manufacturing Engineering Intern · Cell Engineering",
+      "subtitle": "Manufacturing Engineering Intern · LFP Cell Manufacturing",
       "status": "active",
       "order": 3,
       "skills": [
         "Manufacturing",
         "Automation",
-        "Battery Cell Engineering",
+        "LFP Cell Manufacturing",
         "Python",
         "Lean Six Sigma"
       ],
-      "summary": "Incoming Manufacturing Engineering Intern at Tesla's Gigafactory, Cell Engineering department (Summer 2026). Focused on battery cell manufacturing processes, production line optimization, and automation systems for next-gen energy storage.",
+      "summary": "Manufacturing Engineering Intern at Tesla (Jun 2026 – Present), on the LFP Cell Manufacturing team for Megapacks. Working on cell manufacturing processes, production line optimization, and automation systems for utility-scale energy storage.",
       "links": {
         "github": null,
         "demo": null

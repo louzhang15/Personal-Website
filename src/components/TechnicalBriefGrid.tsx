@@ -71,8 +71,10 @@ export function TechnicalBriefGrid({ onLog, flicker }: TechnicalBriefGridProps) 
   return (
     <section className="section-block" id="briefs">
       <div className="section-heading">
-        <p>CLASSIFIED PROJECT BRIEFS</p>
-        <h2>Mechanical systems dossier</h2>
+        <div>
+          <p className="eyebrow">FEATURED DEEP DIVES</p>
+          <h2>Mechanical systems dossier</h2>
+        </div>
       </div>
       <div className="brief-grid">
         {technicalBriefs.map((brief) => (
